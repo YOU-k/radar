@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.1093/nar/gkag1238",
+  "title": "The molecular phenotypes of null alleles in cells (MorPhiC) data resource.",
+  "url": "https://doi.org/10.1093/nar/gkag1238",
+  "abstract": "MorPhiC数据门户整合bulk与单细胞RNA-seq、Perturb-seq、SLAM-seq、染色质可及性和代谢组学等多类扰动表型数据。第4版扩展至人iPSC及胚状体、类器官和分化模型中300余个基因的扰动，采用靶向DNA、RNA和蛋白的互补策略。核心进展是基因中心导航，基因页面整合相关数据。",
+  "authors": "",
+  "venue": "Nucleic acids research",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "iPSC类器官扰动多组学数据资源，含Perturb-seq，契合方向",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "CNS子刊级扰动表型数据资源，含类器官与Perturb-seq，方向必读",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "多组学扰动表型数据整合门户",
+  "data": "bulk与单细胞RNA-seq、Perturb-seq、SLAM-seq、染色质可及性、代谢组学数据",
+  "scenario": "基因功能扰动表型查询",
+  "benchmark": "",
+  "results": "第4版覆盖人iPSC及胚状体、类器官和分化模型中300余个基因的扰动",
+  "availability": "",
+  "limitations": "",
+  "summary": "MorPhiC数据门户整合bulk与单细胞RNA-seq、Perturb-seq、SLAM-seq、染色质可及性和代谢组学等多类扰动表型数据。第4版扩展至人iPSC及胚状体、类器官和分化模型中300余个基因的扰动，采用靶向DNA、RNA和蛋白的互补策略。核心进展是基因中心导航，基因页面整合相关数据。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "3"
+ ],
+ "fulltext_path": "",
+ "added_round": 13,
+ "added_on": "2026-11-29"
+}

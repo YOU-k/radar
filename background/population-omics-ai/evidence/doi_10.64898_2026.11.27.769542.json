@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.64898/2026.11.27.769542",
+  "title": "EHRMENEIA: A Benchmark for Foundation Models on Longitudinal Electronic Health Records",
+  "url": "https://doi.org/10.64898/2026.11.27.769542",
+  "abstract": "提出EHRMENEIA基准，为电子健康记录基础模型提供多维评估框架，涵盖下一事件预测、多时间跨度事件发生、轨迹保真度和少样本表征迁移。方法保留各模型原生词表与时间表示，同时将临床输出映射到共享评估对象。应用于两个已发布临床检查点和两个合成演示，发现模型不仅在性能上差异显著，在可评估的临床问题上也存在实质差异。",
+  "authors": "",
+  "venue": "",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "EHR基础模型纵向基准，含轨迹保真与少样本迁移评估，契合方向。",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "EHR基础模型公开基准，属方向评测框架必读。",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "提出EHRMENEIA多维评估基准框架",
+  "data": "两个已发布临床检查点和两个合成演示",
+  "scenario": "纵向电子健康记录基础模型评估",
+  "benchmark": "下一事件预测、多时间跨度事件发生、轨迹保真度、少样本表征迁移",
+  "results": "模型不仅在性能上差异显著，在可评估的临床问题上也存在实质差异",
+  "availability": "",
+  "limitations": "",
+  "summary": "提出EHRMENEIA基准，为电子健康记录基础模型提供多维评估框架。方法保留各模型原生词表与时间表示，同时将临床输出映射到共享评估对象，涵盖下一事件预测、多时间跨度事件发生、轨迹保真度和少样本表征迁移。应用于两个已发布临床检查点和两个合成演示，发现模型不仅在性能上差异显著，在可评估的临床问题上也存在实质差异。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "5"
+ ],
+ "fulltext_path": "",
+ "added_round": 17,
+ "added_on": "2026-11-29"
+}
