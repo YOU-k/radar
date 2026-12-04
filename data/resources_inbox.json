@@ -342,5 +342,15 @@
   "day": "2026-11-27",
   "source": "daily",
   "theme": "organoid"
+ },
+ {
+  "name": "Precious3GPT: multimodal multi-species multi-omics multi-tissue transformer for aging research and drug discovery.",
+  "kind": "model",
+  "url": "https://doi.org/10.18632/aging.206447",
+  "note": "多物种多组学衰老与药物发现Transformer，直接可用于衰老建模，权重需确认。",
+  "score": 7.0,
+  "day": "2026-12-04",
+  "source": "daily",
+  "theme": "aging"
  }
 ]
