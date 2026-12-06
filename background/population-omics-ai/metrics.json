@@ -134,5 +134,13 @@
   "score": 0.85,
   "n_evidence": 127,
   "round": 17
+ },
+ {
+  "seed_hit": 1.0,
+  "saturation": 0.7,
+  "highcite": 0.0,
+  "score": 0.85,
+  "n_evidence": 129,
+  "round": 18
  }
 ]

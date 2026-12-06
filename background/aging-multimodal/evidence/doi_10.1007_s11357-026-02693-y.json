@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.1007/s11357-026-02693-y",
+  "title": "Distinct organ-specific aging patterns and cross-organ dynamics in healthy aging and chronic disease.",
+  "url": "https://doi.org/10.1007/s11357-026-02693-y",
+  "abstract": "利用UK Biobank数据分析覆盖心血管、免疫、肾脏、肝脏、肺、代谢和肌肉骨骼7个系统的78项生物标志物，考察健康衰老与慢性病中的年龄相关变化及协方差模式。发现心血管、肺和代谢系统标志物表达水平显著改变，而肾脏、免疫、肝脏和肌肉骨骼系统协方差结构改变更明显。",
+  "authors": "",
+  "venue": "GeroScience",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "UK Biobank多器官衰老模式分析，大规模数据",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "UK Biobank多器官衰老模式分析，大规模数据资源有参考价值",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "分析7系统78项生物标志物的年龄相关变化与协方差模式",
+  "data": "UK Biobank中78项生物标志物（摘要未给样本数）",
+  "scenario": "健康衰老与慢性病",
+  "benchmark": "",
+  "results": "心血管、肺和代谢系统标志物表达水平显著改变；肾脏、免疫、肝脏和肌肉骨骼系统协方差结构改变更明显",
+  "availability": "",
+  "limitations": "",
+  "summary": "利用UK Biobank数据，分析覆盖心血管、免疫、肾脏、肝脏、肺、代谢和肌肉骨骼7个系统的78项生物标志物。考察健康衰老与慢性病中的年龄相关变化及协方差模式。发现心血管、肺和代谢系统标志物表达水平显著改变，而肾脏、免疫、肝脏和肌肉骨骼系统协方差结构改变更明显。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.2"
+ ],
+ "fulltext_path": "",
+ "added_round": 14,
+ "added_on": "2026-12-06"
+}

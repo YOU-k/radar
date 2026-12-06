@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.1016/j.lanhl.2026.100941",
+  "title": "A next-generation electronic frailty index leveraging deep learning on unstructured health records extends risk prediction across the full frailty spectrum: a population-based study in Finland.",
+  "url": "https://doi.org/10.1016/j.lanhl.2026.100941",
+  "abstract": "研究基于芬兰中部193636名35-103岁人群2010-2023年纵向电子健康记录，构建含诊断码、实验室检查和深度学习NLP从自由文本提取条目的53项电子衰弱指数。采用Cox比例风险模型分析基线eFI与不良结局的关联，将风险预测扩展至全衰弱谱系和成年全年龄段。",
+  "authors": "",
+  "venue": "The lancet. Healthy longevity",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "芬兰19万人EHR深度学习衰弱指数，纵向轨迹预测契合",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "芬兰19万人EHR深度学习衰弱指数，人群队列纵向轨迹代表工作",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "深度学习NLP+53项电子衰弱指数+Cox模型",
+  "data": "芬兰中部193636人纵向电子健康记录（2010-2023）",
+  "scenario": "全年龄段衰弱风险预测",
+  "benchmark": "传统电子衰弱指数/既往衰弱评估",
+  "results": "构建53项eFI，将风险预测扩展至全衰弱谱系及35-103岁全年龄段",
+  "availability": "",
+  "limitations": "单地区人群，回顾性EHR数据，外部验证有限",
+  "summary": "研究构建新一代电子衰弱指数以扩展风险预测。基于芬兰中部193636人2010-2023年纵向电子健康记录，整合诊断码、实验室检查及深度学习NLP从自由文本提取的条目，形成53项eFI，并用Cox模型分析其与不良结局关联。结果显示该指数可将风险预测扩展至全衰弱谱系和成年全年龄段。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.3"
+ ],
+ "fulltext_path": "",
+ "added_round": 18,
+ "added_on": "2026-12-06"
+}

@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.1016/j.cels.2026.101786",
+  "title": "Single-cell morpho-molecular foundation modeling from histopathology with PAST.",
+  "url": "https://doi.org/10.1016/j.cels.2026.101786",
+  "abstract": "提出PAST，基于约2000万个配对细胞图像-转录组实例（49个组织切片、15种肿瘤/组织背景）联合编码细胞形态与基因表达，学习统一跨模态表征。模型可从常规H&E切片实现单细胞基因表达预测、虚拟免疫组化和多模态生存分析。",
+  "authors": "",
+  "venue": "Cell systems",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "形态-转录组跨模态基础模型，可预测表达与虚拟染色",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "形态-转录组跨模态基础模型，公开权重，契合多模态整合",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "PAST跨模态联合编码细胞形态与基因表达",
+  "data": "约2000万个配对细胞图像-转录组实例，49个组织切片，15种组织背景",
+  "scenario": "H&E切片单细胞基因表达预测",
+  "benchmark": "未提及具体基准或对比对象",
+  "results": "可从常规H&E切片实现单细胞基因表达预测、虚拟免疫组化和多模态生存分析",
+  "availability": "",
+  "limitations": "未提及",
+  "summary": "提出PAST单细胞形态-分子基础模型，联合编码细胞形态与基因表达学习统一跨模态表征。基于约2000万个配对细胞图像-转录组实例、49个组织切片、15种肿瘤/组织背景训练。模型可从常规H&E切片实现单细胞基因表达预测、虚拟免疫组化和多模态生存分析。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.2"
+ ],
+ "fulltext_path": "",
+ "added_round": 15,
+ "added_on": "2026-12-06"
+}

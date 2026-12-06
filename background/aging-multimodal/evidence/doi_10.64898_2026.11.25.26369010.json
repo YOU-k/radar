@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.64898/2026.11.25.26369010",
+  "title": "Event-Proximity Organ Clocks in Humans Link Multi-organ Biology to Disease and Mortality",
+  "url": "https://doi.org/10.64898/2026.11.25.26369010",
+  "abstract": "提出EPOCH框架，基于器官与组学特异的影像、蛋白组和代谢组特征学习个体对未来疾病发病与死亡的邻近程度。构建的死亡率EPOCH时钟揭示全身遗传与临床风险架构，并在预测系统性疾病的终点上优于传统生物学年龄时钟。",
+  "authors": "",
+  "venue": "",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 8.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "多器官多组学衰老时钟，优于传统生物年龄，契合方向",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "多器官事件邻近时钟，多组学整合且优于传统生物年龄，代表新范式",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "EPOCH框架，器官/组学特异特征学习疾病与死亡邻近度",
+  "data": "影像、蛋白组、代谢组等多组学个体数据（摘要未给样本数）",
+  "scenario": "疾病发病与死亡风险预测",
+  "benchmark": "传统生物学年龄时钟",
+  "results": "死亡率EPOCH时钟揭示全身遗传与临床风险架构，预测系统性疾病终点优于传统生物学年龄时钟",
+  "availability": "",
+  "limitations": "",
+  "summary": "提出EPOCH框架，基于器官与组学特异的影像、蛋白组和代谢组特征，学习个体对未来疾病发病与死亡的邻近程度。构建死亡率EPOCH时钟并评估其风险架构与预测性能。发现该时钟揭示全身遗传与临床风险架构，且在预测系统性疾病终点上优于传统生物学年龄时钟。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.2"
+ ],
+ "fulltext_path": "",
+ "added_round": 14,
+ "added_on": "2026-12-06"
+}

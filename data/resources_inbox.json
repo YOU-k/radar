@@ -352,5 +352,29 @@
   "day": "2026-12-04",
   "source": "daily",
   "theme": "aging"
+ },
+ {
+  "name": "BRAIN Initiative Cell Atlas Network (BICAN)",
+  "kind": "dataset",
+  "url": "",
+  "note": "多模态单细胞脑图谱整合 · 被 2 篇高分工作使用：Mesoscale molecular architecture of the  / Cross-species multiomic atlas of the pri",
+  "day": "2026-12-06",
+  "source": "daily-infra",
+  "used_by_titles": [
+   "Mesoscale molecular architecture of the striatum across cell types and adult aging.",
+   "Cross-species multiomic atlas of the primate basal ganglia."
+  ]
+ },
+ {
+  "name": "SEA-AD",
+  "kind": "dataset",
+  "url": "",
+  "note": "空间转录组临床预测与发现 · 被 2 篇高分工作使用：A consensus spinal cord cell-type atlas  / Disruption of cell-type-specific molecul",
+  "day": "2026-12-06",
+  "source": "daily-infra",
+  "used_by_titles": [
+   "A consensus spinal cord cell-type atlas across mouse, macaque, and human.",
+   "Disruption of cell-type-specific molecular programs of striatal spiny projection neurons in autism."
+  ]
  }
 ]

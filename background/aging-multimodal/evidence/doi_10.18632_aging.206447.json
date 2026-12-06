@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.18632/aging.206447",
+  "title": "Precious3GPT: multimodal multi-species multi-omics multi-tissue transformer for aging research and drug discovery.",
+  "url": "https://doi.org/10.18632/aging.206447",
+  "abstract": "提出Precious3GPT（P3GPT），融合文本、表格和知识图谱表征的多模态多物种多组学多组织Transformer，支持年龄预测、靶点发现、样本分类、药物敏感性预测及组学响应复现等任务。模型习得化合物、病理与跨物种组织基因调控间相互作用的直觉。",
+  "authors": "",
+  "venue": "Aging",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "多模态多物种衰老基础模型，契合AI基准方向",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "多物种多组学衰老基础模型，支持年龄预测，属方向基础模型",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "Precious3GPT多模态多物种多组学多组织Transformer",
+  "data": "文本、表格、知识图谱等多模态多组学数据（摘要未给样本数）",
+  "scenario": "衰老研究与药物发现",
+  "benchmark": "",
+  "results": "支持年龄预测、靶点发现、样本分类、药物敏感性预测及组学响应复现等任务",
+  "availability": "",
+  "limitations": "",
+  "summary": "提出Precious3GPT（P3GPT），一个融合文本、表格和知识图谱表征的多模态多物种多组学多组织Transformer。模型用于年龄预测、靶点发现、样本分类、药物敏感性预测及组学响应复现等任务。发现模型习得化合物、病理与跨物种组织基因调控间相互作用的直觉。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.4"
+ ],
+ "fulltext_path": "",
+ "added_round": 14,
+ "added_on": "2026-12-06"
+}
