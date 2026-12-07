@@ -376,5 +376,15 @@
    "A consensus spinal cord cell-type atlas across mouse, macaque, and human.",
    "Disruption of cell-type-specific molecular programs of striatal spiny projection neurons in autism."
   ]
+ },
+ {
+  "name": "Pan-cancer single-cell atlas defines cellular modules and exhausted CD8⁺ T-cell coupling in tumour microenvironments",
+  "kind": "dataset",
+  "url": "https://doi.org/10.64898/2026.12.01.769934",
+  "note": "470万细胞泛癌单细胞图谱与可溯源资源，规模大，可作参考与整合底图",
+  "score": 7.0,
+  "day": "2026-12-07",
+  "source": "daily",
+  "theme": "singlecell"
  }
 ]
