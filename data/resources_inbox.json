@@ -386,5 +386,25 @@
   "day": "2026-12-07",
   "source": "daily",
   "theme": "singlecell"
+ },
+ {
+  "name": "PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale",
+  "kind": "model",
+  "url": "https://arxiv.org/abs/2612.12226",
+  "note": "UKB 33.7万人多模态基础模型，基因+表型+影像，人群医学建模高度契合。",
+  "score": 8.0,
+  "day": "2026-12-09",
+  "source": "daily",
+  "theme": "cohort"
+ },
+ {
+  "name": "A genome-scale siRNA perturbation atlas mapped by HiMAP-seq",
+  "kind": "dataset",
+  "url": "https://doi.org/10.64898/2026.12.07.771289",
+  "note": "大规模阵列siRNA扰动图谱，9296基因敲低，可重建基因调控网络，与扰动响应建模相关。",
+  "score": 7.0,
+  "day": "2026-12-09",
+  "source": "daily",
+  "theme": "singlecell"
  }
 ]
