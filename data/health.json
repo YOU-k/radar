@@ -1,31 +1,30 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "sources": {
-  "arxiv": 52,
-  "europepmc": 851,
-  "semantic_scholar": 3,
+  "arxiv": 21,
+  "europepmc": 839,
+  "semantic_scholar": 7,
   "huggingface": 0,
-  "github": 0,
-  "rss": 9
+  "github": 157,
+  "rss": 6
  },
  "errors": [],
  "stages": {
   "score": {
-   "sent": 70,
+   "sent": 56,
    "unscored": 0
   },
   "deepread": 0,
-  "context": 11,
-  "enrich": 11,
+  "context": 0,
+  "enrich": 0,
   "resources": 0,
-  "extract": 9
+  "extract": 0
  },
  "llm": {
-  "ok": 9,
+  "ok": 3,
   "fail": 0
  },
  "problems": [
-  "huggingface 0 条",
-  "github 0 条"
+  "huggingface 0 条"
  ]
 }
