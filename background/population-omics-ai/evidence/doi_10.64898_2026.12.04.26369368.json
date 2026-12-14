@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.64898/2026.12.04.26369368",
+  "title": "Unsupervised ECG-derived electrical phenotypes reveal distinct physiological states, genetic profiles and cardiovascular risk trajectories",
+  "url": "https://doi.org/10.64898/2026.12.04.26369368",
+  "abstract": "从67,434名无现患心血管病UK Biobank参与者的静息12导联ECG提取277个特征，用聚类识别电表型并以机器学习分类框架量化为连续评分。结合临床变量、心脏磁共振指标与全基因组数据刻画表型，发现其与 incident 结局、解剖及遗传特征的关联。",
+  "authors": "",
+  "venue": "",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "UKB六万人ECG无监督表型+遗传整合，契合多组学队列",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "UKB 6.7万人ECG电表型聚类，整合遗传与结局，属人群多组学交叉",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "ECG特征聚类识别电表型并用机器学习量化评分",
+  "data": "UK Biobank 67,434名无现患心血管病参与者的静息12导联ECG，277个特征",
+  "scenario": "无心血管病人群风险分层",
+  "benchmark": "",
+  "results": "",
+  "availability": "",
+  "limitations": "",
+  "summary": "研究从67,434名无现患心血管病UK Biobank参与者的静息12导联ECG中提取277个特征，用无监督聚类识别电表型，并以机器学习分类框架将其量化为连续评分。随后结合临床变量、心脏磁共振指标与全基因组数据刻画各表型的生理、解剖与遗传特征。研究发现这些电表型对应不同的生理状态、遗传谱及 incident 心血管结局风险轨迹。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.2"
+ ],
+ "fulltext_path": "",
+ "added_round": 19,
+ "added_on": "2026-12-14"
+}

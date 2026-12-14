@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "arxiv:2612.07460",
+  "title": "Mapping relationships in cardiometabolic disease progression through directed networks: Insights from nationwide longitudinal health records",
+  "url": "https://arxiv.org/abs/2612.07460",
+  "abstract": "研究用连续时间多变量Hawkes过程对丹麦503,392名40-80岁、至少三次心血管代谢事件者的疾病史建模，估计既往诊断与后续事件发生率的关联，并汇总为有向共病网络。在1,141,292人的更广队列中加入38项风险因素重复分析，揭示疾病间的方向性与时序关系。",
+  "authors": "",
+  "venue": "",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "丹麦全国百万级队列，Hawkes有向共病网络，方法有实质新意",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "丹麦全国50万人纵向EHR有向共病网络，队列规模大且方法有创新",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "连续时间多变量Hawkes过程建模有向共病网络",
+  "data": "丹麦503,392人心血管代谢事件史；扩展队列1,141,292人；UK Biobank 75,176人",
+  "scenario": "心血管代谢疾病进展与共病方向性",
+  "benchmark": "基线丹麦队列与UK Biobank外部重复验证",
+  "results": "基线网络841对中695条有向边（密度82.6%）；最强边为扩张型心肌病→心衰（强度1.58）；CKD分期呈48-72月双峰激发",
+  "availability": "",
+  "limitations": "观察性登记数据，推断为Granger因果而非机制因果",
+  "summary": "研究用连续时间多变量Hawkes过程对丹麦全国健康登记中503,392名40-80岁、至少三次心血管代谢事件者的疾病史建模，估计既往诊断对后续事件发生率的激发强度并汇总为有向共病网络。方法上以29种CMD事件构建29×29激发矩阵，并在1,141,292人扩展队列中加入38项风险因素重复分析，另用UK Biobank 75,176人做外部重复。结果发现841对疾病中695条有向边，最强关系为扩张型心肌病→心衰、CKD分期级联及心衰自激发，CKD分期转移呈48-72月双峰激发模式。",
+  "_unverified_numbers": [],
+  "_basis": "abstract+results"
+ },
+ "sections": [
+  "2.1"
+ ],
+ "fulltext_path": "cache",
+ "added_round": 19,
+ "added_on": "2026-12-14"
+}

@@ -406,5 +406,53 @@
   "day": "2026-12-09",
   "source": "daily",
   "theme": "singlecell"
+ },
+ {
+  "name": "GWAS summary statistics",
+  "kind": "dataset",
+  "url": "",
+  "note": "多基因风险评分与遗传分析 · 被 2 篇高分工作使用：Regularized ensemble polygenic risk pred / Sex-specific proteomic risk scores revea",
+  "day": "2026-12-14",
+  "source": "daily-infra",
+  "used_by_titles": [
+   "Regularized ensemble polygenic risk prediction with GWAS summary statistics.",
+   "Sex-specific proteomic risk scores reveal distinct cardiovascular risk profiles and improve prediction of major adverse cardiovascular events in hypertension."
+  ]
+ },
+ {
+  "name": "single-cell RNA-seq",
+  "kind": "dataset",
+  "url": "",
+  "note": "单细胞转录组分析与建模 · 被 2 篇高分工作使用：Echidna: a Bayesian framework for integr / Age-dependent progenitor switching shape",
+  "day": "2026-12-14",
+  "source": "daily-infra",
+  "used_by_titles": [
+   "Echidna: a Bayesian framework for integrative inference of copy number alterations impacting phenotypic plasticity.",
+   "Age-dependent progenitor switching shapes adult brown adipose tissue heterogeneity."
+  ]
+ },
+ {
+  "name": "spatial transcriptomics",
+  "kind": "dataset",
+  "url": "",
+  "note": "空间组学聚类与图谱构建 · 被 2 篇高分工作使用：Principles and assumptions underlying do / A genome-scale siRNA perturbation atlas ",
+  "day": "2026-12-14",
+  "source": "daily-infra",
+  "used_by_titles": [
+   "Principles and assumptions underlying domain detection in spatial transcriptomics.",
+   "A genome-scale siRNA perturbation atlas mapped by HiMAP-seq"
+  ]
+ },
+ {
+  "name": "UKB-PPP plasma proteomics",
+  "kind": "dataset",
+  "url": "",
+  "note": "血浆蛋白组与疾病预测 · 被 2 篇高分工作使用：Human fallopian tube-on-a-chip for precl / Spatiotemporal transcriptomic atlas of h",
+  "day": "2026-12-14",
+  "source": "daily-infra",
+  "used_by_titles": [
+   "Human fallopian tube-on-a-chip for preclinical testing of non-hormonal contraceptives with living human sperm.",
+   "Spatiotemporal transcriptomic atlas of human embryos from gastrulation to early organogenesis."
+  ]
  }
 ]

@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.64898/2026.12.07.771289",
+  "title": "A genome-scale siRNA perturbation atlas mapped by HiMAP-seq",
+  "url": "https://doi.org/10.64898/2026.12.07.771289",
+  "abstract": "利用阵列式siRNA敲低结合靶向bulk转录组测序构建HiMAP-seq遗传扰动图谱HiGPA，涵盖9,286个基因敲低的29,449个转录组，获得8,119个基因的稳健特征。据此重建人类基因调控网络，鉴定ZNF816为CD274(PD-L1)的直接转录激活因子，并为未表征基因赋予通路注释。",
+  "authors": "",
+  "venue": "",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "基因组规模扰动图谱，数据资源可复用，契合虚拟细胞方向",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "基因组规模siRNA扰动图谱，可作虚拟细胞扰动数据资源",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "阵列式siRNA敲低+靶向bulk转录组测序",
+  "data": "9,286个基因敲低的29,449个转录组",
+  "scenario": "遗传扰动图谱构建",
+  "benchmark": "未提及",
+  "results": "获得8,119个基因稳健特征；重建人类基因调控网络；鉴定ZNF816为CD274直接转录激活因子",
+  "availability": "",
+  "limitations": "",
+  "summary": "构建了基于阵列式siRNA敲低结合靶向bulk转录组测序的HiMAP-seq遗传扰动图谱HiGPA。对9,286个基因进行敲低，获得29,449个转录组，并提取8,119个基因的稳健特征。据此重建人类基因调控网络，鉴定ZNF816为CD274(PD-L1)的直接转录激活因子，并为未表征基因赋予通路注释。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "3"
+ ],
+ "fulltext_path": "",
+ "added_round": 16,
+ "added_on": "2026-12-14"
+}

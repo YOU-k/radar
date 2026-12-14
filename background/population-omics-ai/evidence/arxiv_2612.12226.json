@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "arxiv:2612.12226",
+  "title": "PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale",
+  "url": "https://arxiv.org/abs/2612.12226",
+  "abstract": "提出PM1多模态基础模型，整合UK Biobank 337,129人的遗传、临床与影像数据，学习患者级表征，聚焦眼部与全身性状。采用模态专属编码器加共享Transformer的中间融合架构，并以通路为基础的基因型编码器应对高维与缺失问题。",
+  "authors": "",
+  "venue": "",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 8.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "UKB三十三万多人多模态基础模型，正合方向定义",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "UKB 33万人多模态基础模型，生物样本库级患者表征，方向代表工作",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "多模态基础模型，模态专属编码器加共享Transformer中间融合",
+  "data": "UK Biobank 337,129人的遗传、临床与影像数据",
+  "scenario": "眼部与全身性状的患者级表征学习",
+  "benchmark": "SigLIP成对对比损失与无对比学习模型",
+  "results": "缺失不变对比目标使青光眼线性探针MAE较无对比学习降13.16%、较传统对比学习降5.29%；DR特征F644单独AUC 0.94",
+  "availability": "",
+  "limitations": "模态不平衡与分布偏移风险，需依赖大规模多模态数据",
+  "summary": "研究提出PM1多模态基础模型，整合UK Biobank 337,129人的遗传、临床与影像数据学习患者级表征，聚焦眼部与全身性状。架构采用模态专属编码器加共享Transformer的中间融合，并以通路为基础的基因型编码器应对高维与缺失问题，同时引入缺失不变的对比目标。结果显示该目标减少按模态可用性聚类、保留临床相关结构，青光眼探针MAE较无对比学习降低13.16%，稀疏自编码器特征可对应IFN-γ、核受体等通路及黄斑区图像归因。",
+  "_unverified_numbers": [],
+  "_basis": "abstract+results"
+ },
+ "sections": [
+  "2.3"
+ ],
+ "fulltext_path": "cache",
+ "added_round": 19,
+ "added_on": "2026-12-14"
+}

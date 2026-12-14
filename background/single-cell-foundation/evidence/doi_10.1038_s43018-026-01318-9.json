@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.1038/s43018-026-01318-9",
+  "title": "A foundation model integrates spatial proteomics datasets.",
+  "url": "https://doi.org/10.1038/s43018-026-01318-9",
+  "abstract": "该研究构建了一个整合空间蛋白组数据集的基础模型，但摘要缺失，无法获知具体方法、数据规模与关键结果。",
+  "authors": "",
+  "venue": "Nature cancer",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "空间蛋白组基础模型，契合多模态整合方向",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "空间蛋白组基础模型，Nature Cancer，方向必读",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "基础模型整合空间蛋白组数据集",
+  "data": "",
+  "scenario": "空间蛋白组数据整合",
+  "benchmark": "",
+  "results": "",
+  "availability": "",
+  "limitations": "摘要缺失，无法获知具体方法、数据规模与关键结果",
+  "summary": "该研究构建了一个整合空间蛋白组数据集的基础模型。由于摘要缺失，无法获知具体方法、数据规模与关键结果。因此本文的具体发现无法从现有信息中提取。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.2"
+ ],
+ "fulltext_path": "",
+ "added_round": 16,
+ "added_on": "2026-12-14"
+}

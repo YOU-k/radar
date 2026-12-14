@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.64898/2026.12.10.26369992",
+  "title": "Multimodal organ aging clocks from routine chest computed tomography",
+  "url": "https://doi.org/10.64898/2026.12.10.26369992",
+  "abstract": "开发TomoClock，一个基于46344例胸部CT及放射报告句子的十器官多模态深度学习年龄时钟，仅用CT即可应用。各器官年龄与实龄相关0.80-0.95，全局年龄相关0.96。器官年龄差可追踪本器官异常，如心脏年龄差检测心脏增大AUC 0.857，主动脉年龄差检测动脉壁钙化。",
+  "authors": "",
+  "venue": "",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "4.6万例CT多器官多模态衰老时钟，方法新且可复用",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "4.6万例胸部CT多器官多模态衰老时钟，代表性强",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "十器官多模态深度学习年龄时钟TomoClock",
+  "data": "46344例胸部CT及放射报告句子",
+  "scenario": "常规胸部CT器官衰老评估",
+  "benchmark": "与实龄相关性对比；器官异常检测",
+  "results": "各器官年龄与实龄相关0.80-0.95，全局年龄相关0.96；心脏年龄差检测心脏增大AUC 0.857，主动脉年龄差检测动脉壁钙化",
+  "availability": "",
+  "limitations": "",
+  "summary": "开发了基于常规胸部CT的十器官多模态衰老时钟TomoClock。方法上融合胸部CT影像与放射报告句子进行深度学习建模，仅用CT即可应用。结果显示各器官年龄与实龄相关0.80-0.95、全局年龄相关0.96，器官年龄差可追踪本器官异常，如心脏年龄差检测心脏增大AUC 0.857、主动脉年龄差检测动脉壁钙化。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.2"
+ ],
+ "fulltext_path": "",
+ "added_round": 15,
+ "added_on": "2026-12-14"
+}
