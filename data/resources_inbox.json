@@ -454,5 +454,15 @@
    "Human fallopian tube-on-a-chip for preclinical testing of non-hormonal contraceptives with living human sperm.",
    "Spatiotemporal transcriptomic atlas of human embryos from gastrulation to early organogenesis."
   ]
+ },
+ {
+  "name": "A pan-cancer harmonized multi-omic drug response dataset for cell lines, organoids, and xenografts",
+  "kind": "dataset",
+  "url": "https://doi.org/10.64898/2026.12.16.773118",
+  "note": "跨细胞系/类器官/异种移植的统一药物响应多组学数据集，可直接用于建模",
+  "score": 7.0,
+  "day": "2026-12-18",
+  "source": "daily",
+  "theme": "organoid"
  }
 ]
