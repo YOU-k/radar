@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.64898/2026.12.10.26370161",
+  "title": "The architecture of plasma proteomic information about future disease",
+  "url": "https://doi.org/10.64898/2026.12.10.26370161",
+  "abstract": "研究对UK Biobank 31,082名参与者的基线血浆蛋白组应用方差组分框架，刻画未来10年125种新发疾病的蛋白组信息。在校正临床协变量（含基线靶向用药）后，蛋白组变异解释疾病易感方差的22±0.7%，且信息可提前数年预测疾病，优于临床风险预测。",
+  "authors": "",
+  "venue": "",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 8.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "UK Biobank 3万人血浆蛋白组预测125种疾病，定量支撑强",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "UK Biobank 3万人血浆蛋白组预测未来疾病，属人群多组学整合必读",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "方差组分框架分析血浆蛋白组",
+  "data": "UK Biobank 31,082名参与者基线血浆蛋白组",
+  "scenario": "未来10年125种新发疾病预测",
+  "benchmark": "临床风险预测模型",
+  "results": "校正临床协变量后，蛋白组变异解释疾病易感方差22±0.7%，可提前数年预测疾病，优于临床风险预测",
+  "availability": "",
+  "limitations": "",
+  "summary": "研究刻画血浆蛋白组对未来10年125种新发疾病的信息架构。对UK Biobank 31,082名参与者基线血浆蛋白组应用方差组分框架，并校正临床协变量（含基线靶向用药）。发现蛋白组变异解释疾病易感方差的22±0.7%，且可提前数年预测疾病，优于临床风险预测。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.2"
+ ],
+ "fulltext_path": "",
+ "added_round": 20,
+ "added_on": "2026-12-20"
+}

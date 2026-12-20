@@ -1,0 +1,69 @@
+{
+ "candidate": {
+  "id": "arxiv:2612.17687",
+  "title": "Circadian immune rhythms shape daily oscillations in human biological age",
+  "url": "https://arxiv.org/abs/2612.17687",
+  "abstract": "研究在多个时间序列队列的2000余份连续血样上评估34个表观遗传与转录组衰老时钟。15个表观遗传时钟呈24小时振荡，峰值与中性粒细胞同步，但在纯化中性粒细胞或校正细胞组成后节律消失，表明振荡源于白细胞比例变化而非细胞内在甲基化周期。",
+  "authors": "",
+  "venue": "",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "2000余份连续血样评估34个衰老时钟，揭示节律来源，方法有实质新意",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "2000余份连续血样评估34个衰老时钟，揭示节律来源，具方法学与传播价值",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "31个表观遗传时钟+3个转录组时钟的24小时余弦节律分析",
+  "data": "7个时间序列队列>2000份连续血样；DNAm 199份、RNA 1856份",
+  "scenario": "血液生物年龄的昼夜节律",
+  "benchmark": "31个表观遗传时钟（4类模型）与3个转录组时钟",
+  "results": "15/31表观遗传时钟呈24小时振荡，校正细胞组成后节律消失；3个RNA时钟均振荡",
+  "availability": "",
+  "limitations": "表观遗传节律分析仅基于15名健康男性的199份样本，样本量小",
+  "summary": "研究评估血液表观遗传与转录组衰老时钟是否随昼夜波动。作者在7个时间序列队列的2000余份连续血样上，用余弦模型检验31个表观遗传时钟和3个转录组时钟的24小时节律。结果发现15个表观遗传时钟呈昼夜振荡，但校正白细胞组成后节律消失，提示其源于免疫细胞比例变化；3个转录组时钟则一致在下午预测更老、夜间更年轻。",
+  "_unverified_numbers": [
+   {
+    "field": "results",
+    "number": "1.18",
+    "reason": "cited",
+    "dropped": true
+   },
+   {
+    "field": "results",
+    "number": "8.29",
+    "reason": "cited",
+    "dropped": true
+   },
+   {
+    "field": "results",
+    "number": "13.07",
+    "reason": "cited",
+    "dropped": true
+   }
+  ],
+  "_basis": "abstract+results"
+ },
+ "sections": [
+  "2.1"
+ ],
+ "fulltext_path": "cache",
+ "added_round": 16,
+ "added_on": "2026-12-20"
+}

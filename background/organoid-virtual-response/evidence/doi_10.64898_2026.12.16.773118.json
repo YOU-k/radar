@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.64898/2026.12.16.773118",
+  "title": "A pan-cancer harmonized multi-omic drug response dataset for cell lines, organoids, and xenografts",
+  "url": "https://doi.org/10.64898/2026.12.16.773118",
+  "abstract": "构建CODERData数据集，整合18个经协调的多组学与药物响应数据集，覆盖细胞系、患者来源异种移植和离体类器官三类癌症模型系统。数据通过联邦方式更新，旨在为药物响应预测算法提供可溯源训练与验证资源。",
+  "authors": "",
+  "venue": "",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "整合类器官等多模型药物响应多组学数据，可复用基准资源",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "整合类器官等多模型药物响应数据资源，支撑预测建模",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "多组学与药敏数据协调整合",
+  "data": "18个多组学与药物响应数据集，覆盖细胞系、PDX、类器官",
+  "scenario": "泛癌药物响应预测",
+  "benchmark": "",
+  "results": "整合18个经协调数据集，覆盖细胞系、患者来源异种移植、离体类器官三类模型系统",
+  "availability": "联邦方式更新，可溯源",
+  "limitations": "摘要未说明模型系统间异质性校正与批次效应处理细节",
+  "summary": "本文构建了CODERData泛癌多组学药物响应数据集。通过协调整合18个多组学与药物响应数据集，覆盖细胞系、患者来源异种移植和离体类器官三类癌症模型系统，并以联邦方式更新。该资源旨在为药物响应预测算法提供可溯源的训练与验证数据。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "3"
+ ],
+ "fulltext_path": "",
+ "added_round": 16,
+ "added_on": "2026-12-20"
+}

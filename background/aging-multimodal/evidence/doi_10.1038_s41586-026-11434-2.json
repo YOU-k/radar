@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.1038/s41586-026-11434-2",
+  "title": "Spatial single-cell transcriptome-translatome co-profiling in the ageing brain.",
+  "url": "https://doi.org/10.1038/s41586-026-11434-2",
+  "abstract": "提出qRIBOmap空间多组学平台，结合竞争性探针杂交与80S核糖体选择性识别，在同一细胞内以分子分辨率共测转录组与翻译组。该方法可高特异性检测翻译中mRNA并原位定量翻译效率，用于解析衰老脑中的转录-翻译调控贡献。",
+  "authors": "",
+  "venue": "Nature",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 8.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "空间转录组-翻译组共测新平台，用于衰老脑解析，方法学新意强",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "Nature空间转录-翻译共测平台，衰老脑多组学图谱，方法学突破",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "qRIBOmap空间转录组-翻译组共测平台",
+  "data": "衰老脑组织，样本规模未提及",
+  "scenario": "衰老脑空间多组学解析",
+  "benchmark": "",
+  "results": "摘要未给出定量结果",
+  "availability": "",
+  "limitations": "摘要未报告样本规模与定量验证结果",
+  "summary": "研究提出qRIBOmap空间多组学平台，用于在同一细胞内共测转录组与翻译组。该方法结合竞争性探针杂交与80S核糖体选择性识别，以分子分辨率检测翻译中mRNA并原位定量翻译效率。该平台用于解析衰老脑中转录与翻译调控的贡献。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.3"
+ ],
+ "fulltext_path": "",
+ "added_round": 16,
+ "added_on": "2026-12-20"
+}

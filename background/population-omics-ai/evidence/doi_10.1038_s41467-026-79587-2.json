@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "id": "doi:10.1038/s41467-026-79587-2",
+  "title": "Population genomics of four-dimensional cardiac motion reveals non-myocyte regulatory programmes.",
+  "url": "https://doi.org/10.1038/s41467-026-79587-2",
+  "abstract": "对UK Biobank 78,113名成人的四维心脏影像用无监督深度学习提取左心室运动的潜在表征，并做全基因组关联分析。共发现39个遗传位点，其中三分之二未被传统影像指标检出，且揭示出心肌细胞、传导系统与非心肌细胞特异的调控程序，并在人类心脏单细胞图谱中得到验证。",
+  "authors": "",
+  "venue": "Nature communications",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0,
+   "pmcid": "PMC13870249"
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "UK Biobank 7.8万人心脏影像深度学习+GWAS，方法新颖",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "UK Biobank 7.8万人心脏运动深度学习+GWAS，方法学与遗传发现兼具",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "无监督深度学习提取左心室运动表征并做GWAS",
+  "data": "UK Biobank 78,113名成人四维心脏影像",
+  "scenario": "心脏运动遗传学与调控程序解析",
+  "benchmark": "传统影像指标",
+  "results": "发现39个遗传位点，其中三分之二未被传统影像指标检出；揭示心肌细胞、传导系统与非心肌细胞特异调控程序，并在人类心脏单细胞图谱中验证",
+  "availability": "",
+  "limitations": "",
+  "summary": "研究对四维心脏运动进行群体基因组学分析。用无监督深度学习从UK Biobank 78,113名成人的四维心脏影像提取左心室运动潜在表征，并做全基因组关联分析。共发现39个遗传位点，其中三分之二未被传统影像指标检出，并揭示出心肌细胞、传导系统与非心肌细胞特异的调控程序，在人类心脏单细胞图谱中得到验证。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.2"
+ ],
+ "fulltext_path": "",
+ "added_round": 20,
+ "added_on": "2026-12-20"
+}

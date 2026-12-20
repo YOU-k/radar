@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.1016/j.cell.2026.11.032",
+  "title": "First-in-class positron emission tomography tracer for in vivo imaging of senescence.",
+  "url": "https://doi.org/10.1016/j.cell.2026.11.032",
+  "abstract": "开发并表征首类PET示踪剂[18F]FPyGal，用于体内无创检测和定量衰老细胞，以支持衰老治疗药物的个性化应用。",
+  "authors": "",
+  "venue": "Cell",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "首类衰老细胞PET示踪剂，可用于衰老定量建模与干预评估",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "Cell首类衰老PET示踪剂，衰老检测标志性工具，产业与临床跟进潜力大",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "开发首类衰老细胞PET示踪剂[18F]FPyGal",
+  "data": "体内成像，样本规模未提及",
+  "scenario": "体内无创检测衰老细胞",
+  "benchmark": "",
+  "results": "摘要未给出定量结果",
+  "availability": "",
+  "limitations": "摘要未报告定量性能与体内验证细节",
+  "summary": "研究开发并表征首类用于体内成像衰老细胞的PET示踪剂[18F]FPyGal。该示踪剂旨在无创检测和定量衰老细胞。其目标是支持衰老治疗药物的个性化应用。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.5"
+ ],
+ "fulltext_path": "",
+ "added_round": 16,
+ "added_on": "2026-12-20"
+}
