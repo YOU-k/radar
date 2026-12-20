@@ -464,5 +464,25 @@
   "day": "2026-12-18",
   "source": "daily",
   "theme": "organoid"
+ },
+ {
+  "name": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing.",
+  "kind": "dataset",
+  "url": "https://doi.org/10.1038/s41592-026-03353-x",
+  "note": "Nature Methods长读长RNA-seq多平台基准数据集，bulk+单细胞公开可获取",
+  "score": 7.0,
+  "day": "2026-12-20",
+  "source": "daily",
+  "theme": "singlecell"
+ },
+ {
+  "name": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database.",
+  "kind": "dataset",
+  "url": "https://doi.org/10.1038/s41588-026-02868-5",
+  "note": "罕见病面部表型全球数据库，FAIR 子集可获取但非核心",
+  "score": 7.0,
+  "day": "2026-12-20",
+  "source": "daily",
+  "theme": "cohort"
  }
 ]
