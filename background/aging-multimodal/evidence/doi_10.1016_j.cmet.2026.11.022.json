@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "id": "doi:10.1016/j.cmet.2026.11.022",
+  "title": "Caloric restriction in primates identifies AHSG as an endogenous geroprotective mimetic.",
+  "url": "https://doi.org/10.1016/j.cmet.2026.11.022",
+  "abstract": "对老年食蟹猴实施40个月30%热量限制，整合生理、组织病理和多组学分析。发现CR减缓多维生物衰老时钟并逆转组织范围衰老转录组与组织学特征，机制上激活肝细胞FOXO3程序并升高循环AHSG；AHSG通过恢复核FOXO3抑制人肝细胞衰老，在老年小鼠肝脏基因治疗中减少肝衰老。",
+  "authors": "",
+  "venue": "Cell metabolism",
+  "year": null,
+  "citations": null,
+  "found_by": [
+   "inbox"
+  ],
+  "extra": {
+   "radar_score": 7.0
+  }
+ },
+ "panel": [
+  {
+   "role": "bio",
+   "vote": "yes",
+   "reason": "灵长类CR多组学并量化生物衰老时钟，含公开数据",
+   "revised": false
+  },
+  {
+   "role": "media",
+   "vote": "yes",
+   "reason": "灵长类热量限制整合多组学并减缓多维生物衰老时钟，含公开数据",
+   "revised": false
+  }
+ ],
+ "extraction": {
+  "method": "40个月30%热量限制+多组学整合",
+  "data": "老年食蟹猴，40个月30%热量限制，生理/病理/多组学",
+  "scenario": "灵长类热量限制抗衰老",
+  "benchmark": "对照老年食蟹猴（未CR）",
+  "results": "CR减缓多维生物衰老时钟，逆转组织范围衰老转录组与组织学特征；激活肝细胞FOXO3并升高循环AHSG；AHSG恢复核FOXO3抑制人肝细胞衰老，老年小鼠肝脏基因治疗减少肝衰老",
+  "availability": "",
+  "limitations": "摘要未报告样本量、效应量及统计细节；机制验证主要依赖人肝细胞与小鼠模型",
+  "summary": "对老年食蟹猴实施40个月30%热量限制，整合生理、组织病理和多组学分析。发现CR减缓多维生物衰老时钟并逆转组织范围衰老转录组与组织学特征，机制上激活肝细胞FOXO3程序并升高循环AHSG。AHSG通过恢复核FOXO3抑制人肝细胞衰老，在老年小鼠肝脏基因治疗中减少肝衰老。",
+  "_unverified_numbers": [],
+  "_basis": "abstract"
+ },
+ "sections": [
+  "2.2"
+ ],
+ "fulltext_path": "",
+ "added_round": 17,
+ "added_on": "2026-12-27"
+}

@@ -1,4 +1,9 @@
 {
- "date": "2026-12-20",
- "dropped": []
+ "date": "2026-12-27",
+ "dropped": [
+  {
+   "part": "6",
+   "sentence": "图谱侧已覆盖小鼠 13 器官 2031 万细胞核 [https://huggingface.co/datasets/transhumanist-already-exists/pansci-mouse-aging-snrna]、恒河猴脑 11 脑区 530 万细胞 [doi:10.1016/j.cell.2026.09.014]、人内皮 12 组织超 37.5 万细胞 [doi:10.1038/s43587-026-01247-3]，空间转录组进一步揭示免疫球蛋白相关衰老的微环境特征 [doi:10.1016/j.cell.2024.10.019]。"
+  }
+ ]
 }

@@ -126,5 +126,13 @@
   "score": 0.534,
   "n_evidence": 101,
   "round": 16
+ },
+ {
+  "seed_hit": 0.5,
+  "saturation": 0.667,
+  "highcite": 0.46,
+  "score": 0.534,
+  "n_evidence": 101,
+  "round": 17
  }
 ]
