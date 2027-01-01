@@ -484,5 +484,15 @@
   "day": "2026-12-20",
   "source": "daily",
   "theme": "cohort"
+ },
+ {
+  "name": "A multi-tissue genomic resource for amyotrophic lateral sclerosis.",
+  "kind": "dataset",
+  "url": "https://doi.org/10.1016/j.cell.2026.11.039",
+  "note": "Cell发表ALS多组织基因组资源，4746例WGS+RNA-seq，大队列",
+  "score": 7.0,
+  "day": "2027-01-01",
+  "source": "daily",
+  "theme": "aging"
  }
 ]
